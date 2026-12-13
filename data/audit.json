@@ -1,0 +1,61 @@
+{
+  "raw_rows": 1067371,
+  "missing_invoice_or_stock": 0,
+  "blank_invoice_or_stock": 0,
+  "cancellation_rows": 19494,
+  "nonpositive_or_invalid_quantity_price": 6207,
+  "non_merchandise_codes": 6049,
+  "eligible_rows": 1035621,
+  "missing_customer_retained": 234062,
+  "missing_description_retained": 0,
+  "repeated_basket_product_rows_removed": 23585,
+  "basket_product_rows": 1012036,
+  "sheets": {
+    "Year 2009-2010": {
+      "rows": 525461,
+      "columns": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ]
+    },
+    "Year 2010-2011": {
+      "rows": 541910,
+      "columns": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ]
+    }
+  },
+  "archive_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "baskets_sha256": "e0e3d5733e663920876d0175cf8559ef40bcc65c142b53a1ee48044f83da1585",
+  "baskets": 40343,
+  "products": 4704,
+  "date_min": "2009-12-01 07:45:00",
+  "date_max": "2011-12-09 12:50:00",
+  "raw_missing": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 4382,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 243007,
+    "Country": 0,
+    "Sheet": 0
+  },
+  "max_basket": 1105,
+  "pair_occurrences": 49216314
+}
