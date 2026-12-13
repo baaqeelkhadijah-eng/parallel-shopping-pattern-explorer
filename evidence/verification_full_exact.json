@@ -1,0 +1,32 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "process_start_method": "fork",
+    "dataset_sha256": "e0e3d5733e663920876d0175cf8559ef40bcc65c142b53a1ee48044f83da1585",
+    "source_sha256": {
+      "mba.py": "fb5f61f8c628abd6f5f264bc08eab3bc021effbd347aa135616ff4eb0832b069",
+      "parallel_mba.py": "ef45b655f7e58c747aaa2746794d99eb645849bfc4ec90f7a99fbf3ca9cfaaba",
+      "verify_full.py": "458d9f71f9a42545ee4c4becefb1920b1e40029ea2e889fda948e4394699a0d2",
+      "verify_correctness.py": "d8e9abd7b72fd4b834683a53b704cbb18ee56d6d665a2bcadd29da6c20152121"
+    }
+  },
+  "results": [
+    {
+      "case": "100_percent",
+      "workers": 4,
+      "trial": 1,
+      "baskets": 40343,
+      "missing_baskets": 0,
+      "duplicated_or_extra_baskets": 0,
+      "pair_occurrences": 49216314,
+      "distinct_pairs": 5310437,
+      "frequent_pairs": 551,
+      "mismatched_pair_counts": 0,
+      "frequent_output_equal": true,
+      "canonical_sha256": "f76504a1bd0627ef5af5fcf24335b27f4e9d9d79bd6f0b273ce3823b54ad10e6",
+      "sha256_note": "Computed from sequential map after exact equality with parallel map",
+      "status": "PASS"
+    }
+  ]
+}

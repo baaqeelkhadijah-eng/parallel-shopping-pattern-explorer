@@ -1,0 +1,80 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "process_start_method": "fork",
+    "dataset_sha256": "e0e3d5733e663920876d0175cf8559ef40bcc65c142b53a1ee48044f83da1585",
+    "source_sha256": {
+      "mba.py": "fb5f61f8c628abd6f5f264bc08eab3bc021effbd347aa135616ff4eb0832b069",
+      "parallel_mba.py": "ef45b655f7e58c747aaa2746794d99eb645849bfc4ec90f7a99fbf3ca9cfaaba",
+      "verify_correctness.py": "d8e9abd7b72fd4b834683a53b704cbb18ee56d6d665a2bcadd29da6c20152121",
+      "verify_prefix.py": "1ce200532ecd2d351e7942275d802eaef27278f3cc80911ea94d6e1f0207d899"
+    }
+  },
+  "results": [
+    {
+      "case": "first_1000",
+      "workers": 1,
+      "trial": 1,
+      "baskets": 1000,
+      "missing_baskets": 0,
+      "duplicated_or_extra_baskets": 0,
+      "pair_occurrences": 1743368,
+      "distinct_pairs": 913026,
+      "frequent_pairs": 5918,
+      "mismatched_pair_counts": 0,
+      "frequent_output_equal": true,
+      "sequential_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "parallel_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "status": "PASS"
+    },
+    {
+      "case": "first_1000",
+      "workers": 2,
+      "trial": 1,
+      "baskets": 1000,
+      "missing_baskets": 0,
+      "duplicated_or_extra_baskets": 0,
+      "pair_occurrences": 1743368,
+      "distinct_pairs": 913026,
+      "frequent_pairs": 5918,
+      "mismatched_pair_counts": 0,
+      "frequent_output_equal": true,
+      "sequential_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "parallel_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "status": "PASS"
+    },
+    {
+      "case": "first_1000",
+      "workers": 4,
+      "trial": 1,
+      "baskets": 1000,
+      "missing_baskets": 0,
+      "duplicated_or_extra_baskets": 0,
+      "pair_occurrences": 1743368,
+      "distinct_pairs": 913026,
+      "frequent_pairs": 5918,
+      "mismatched_pair_counts": 0,
+      "frequent_output_equal": true,
+      "sequential_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "parallel_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "status": "PASS"
+    },
+    {
+      "case": "first_1000",
+      "workers": 8,
+      "trial": 1,
+      "baskets": 1000,
+      "missing_baskets": 0,
+      "duplicated_or_extra_baskets": 0,
+      "pair_occurrences": 1743368,
+      "distinct_pairs": 913026,
+      "frequent_pairs": 5918,
+      "mismatched_pair_counts": 0,
+      "frequent_output_equal": true,
+      "sequential_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "parallel_sha256": "4c9f34725b9fa193c0de991b728ad5c63875eac869813e82dc1355d08e013289",
+      "status": "PASS"
+    }
+  ]
+}
